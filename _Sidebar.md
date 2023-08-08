@@ -1,0 +1,7 @@
+- [Personal Information and Contact Details:](#personal-information-and-contact-details)
+- [Main technical skills, accumulated knowledge, and experience:](#main-technical-skills-accumulated-knowledge-and-experience)
+  - [Chronology of Education & Experience:](#chronology-of-education-and-work-experience)
+    - [Education:](#education)
+    - [Current Equipment, Tools and Technology Stack:](#current-equipment-tools-and-technology-stack)
+    - [Experience:](#experience:)
+    - [Current Projects:](#current-projects)
