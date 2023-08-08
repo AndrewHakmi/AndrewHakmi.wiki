@@ -1,21 +1,8 @@
-# Curriculum Vitae
-
-#### Table of Contents ####
-- [Personal Information and Contact Details:](#personal-information-and-contact-details)
-- [Main technical skills, accumulated knowledge, and experience:](#main-technical-skills-accumulated-knowledge-and-experience)
-  - [Chronology of Education & Experience:](#chronology-of-education-and-work-experience)
-    - [Education:](#education)
-    - [Current Equipment, Tools and Technology Stack:](#current-equipment-tools-and-technology-stack)
-    - [Experience:](#experience:)
-    - [Current Projects:](#current-projects)
-
----
-
 ### Personal Information and Contact Details:
 
 
 - **Name:** [Andrew Hakmi](https://www.github.com/andrewhakmi)  
-- **Phone:** [+994 50 840 28 10](tel:+994508402810)  
+- **Phone:** [+994508402810](tel:+994508402810)  
 - **E-Mail:** [andrew@xteam.pro](mailto:andrew@xteam.pro)  
 - **Web:** [www.xteam.pro](https://xteam.pro/services)
 
